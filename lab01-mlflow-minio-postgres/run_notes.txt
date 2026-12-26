@@ -1,0 +1,1 @@
+Lab 01 artifact stored in local MinIO (S3).
